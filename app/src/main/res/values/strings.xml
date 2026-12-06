@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TX NOVA</string>
+    <string name="brand_subtitle">A Browser by Metrix Studio</string>
+    <string name="brand_tagline">Always Private — Save Nothing</string>
+    <string name="about_description">Designed for speed, simplicity, and privacy.</string>
+    <string name="about_developer">Developed by Metrix Studio.</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_forward">Go forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_stop">Stop loading</string>
+    <string name="cd_home">Open TX NOVA home</string>
+    <string name="cd_tabs">Switch tabs</string>
+    <string name="cd_new_tab">Open new private tab</string>
+    <string name="cd_bookmarks">Bookmarks</string>
+    <string name="cd_downloads">Downloads</string>
+    <string name="cd_menu">Browser menu</string>
+    <string name="cd_clear_url">Clear address bar</string>
+    <string name="cd_privacy_shield">Privacy dashboard</string>
+    <string name="cd_fullscreen">Toggle full-screen browsing</string>
+    <string name="cd_bookmark_page">Bookmark this page</string>
+</resources>

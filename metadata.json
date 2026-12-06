@@ -1,0 +1,6 @@
+{
+  "name": "TX NOVA",
+  "description": "TX NOVA — A Browser by Metrix Studio. Futuristic, fast, privacy-focused Android browser with DuckDuckGo search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
