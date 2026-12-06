@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TX NOVA — A Browser by Metrix Studio</title>
+  <meta
+    name="description"
+    content="Download TX NOVA for Android — a fast, futuristic, privacy-focused mobile browser by Metrix Studio powered by DuckDuckGo. Always Private — Save Nothing."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="TX NOVA Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none">
+            <defs>
+              <linearGradient id="novaGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="100%" stop-color="#A855F7" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="16" fill="#050C1F" />
+            <path
+              d="M32 9L38.2 25.8L55 32L38.2 38.2L32 55L25.8 38.2L9 32L25.8 25.8L32 9Z"
+              stroke="url(#novaGrad)"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M27 25L45 19L37 37L32 31L27 25Z"
+              fill="url(#novaGrad)"
+              fill-opacity="0.85"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>TX NOVA</strong>
+          <small>by Metrix Studio</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#install">Install Guide</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme">
+          <span id="themeIcon">☀</span>
+        </button>
+        <a id="navDownloadBtn" class="btn btn-sm btn-primary" href="#download">Download APK</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="pill">
+          <span class="pill-dot"></span>
+          <span>Always Private — Save Nothing</span>
+        </div>
+
+        <h1>
+          Browse the web at <span class="gradient-text">nova speed</span> without leaving a trace.
+        </h1>
+
+        <p class="hero-subtitle">
+          <strong>TX NOVA — A Browser by Metrix Studio.</strong> Built natively for Android with
+          DuckDuckGo default search, ephemeral private tabs, local-only bookmarks, and a real
+          built-in download manager.
+        </p>
+
+        <div id="download" class="cta-group">
+          <a
+            id="primaryApkDownload"
+            class="btn btn-lg btn-primary"
+            href="https://github.com/abd361/TX-nova-browser-3.0/releases/latest/download/tx-nova-browser.apk"
+          >
+            <span>Download TX NOVA APK</span>
+            <span class="btn-arrow">↓</span>
+          </a>
+          <a
+            id="releasesFallbackLink"
+            class="btn btn-lg btn-ghost"
+            href="https://github.com/abd361/TX-nova-browser-3.0/releases"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            All Releases &amp; Source
+          </a>
+        </div>
+
+        <div class="release-meta" id="releaseMeta">
+          <span class="mono-badge" id="versionBadge">v1.0.0 • Android 7.0+ (API 24+)</span>
+          <span class="meta-dot">•</span>
+          <span id="sizeBadge">Checking latest release...</span>
+        </div>
+      </div>
+
+      <div class="hero-showcase" aria-label="TX NOVA Android browser preview">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mock-omnibox">
+              <span class="mock-lock">🛡</span>
+              <span class="mock-url">Search DuckDuckGo or enter URL</span>
+              <span class="mock-tab-count">1</span>
+            </div>
+
+            <div class="mock-home">
+              <div class="mock-badge">Always Private • Save Nothing</div>
+              <div class="mock-emblem">✦</div>
+              <div class="mock-title">TX NOVA</div>
+              <div class="mock-sub">A Browser by Metrix Studio</div>
+              <div class="mock-search">
+                <span>🔍</span>
+                <span>Search privately with DuckDuckGo</span>
+              </div>
+              <div class="mock-chips">
+                <span>Bookmarks</span>
+                <span>Downloads</span>
+                <span>Privacy</span>
+                <span>Settings</span>
+              </div>
+            </div>
+
+            <div class="mock-bottom-bar">
+              <span>←</span>
+              <span>→</span>
+              <span>⌂</span>
+              <span>＋</span>
+              <span class="mock-tab-box">1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">Built for Real Browsing</span>
+        <h2>Fast, minimal, and genuinely native.</h2>
+        <p>Every feature is powered by native Android WebView and system APIs—no website iframes or fake mockups.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">🦆</div>
+          <h3>DuckDuckGo by Default</h3>
+          <p>Automatic URL detection, live search suggestions, and instant switching between DuckDuckGo, Brave, Startpage, Qwant, Ecosia, or Google.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🛡</div>
+          <h3>Private Tabs &amp; Previews</h3>
+          <p>Every tab runs ephemerally in memory with third-party cookies blocked, live visual previews, and one-tap Clear All Browsing Data.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🔖</div>
+          <h3>Local Folder Bookmarks</h3>
+          <p>Organize favorite sites into custom folders stored strictly on your device, completely separate from browsing history.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⬇</div>
+          <h3>Real Download Manager</h3>
+          <p>Powered by Android DownloadManager with live byte progress, completion status, file opening, and clear error reporting.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🖥</div>
+          <h3>Desktop Mode &amp; Full-Screen</h3>
+          <p>Toggle desktop User-Agent per tab, enjoy edge-to-edge full-screen browsing and video, and upload files safely via Android's document picker.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>Dark Navy &amp; Clean Light</h3>
+          <p>Crafted with deep space navy, electric blue, and neon purple accents—plus Clean Light and System theme modes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" class="section container">
+      <div class="privacy-panel">
+        <div class="privacy-col">
+          <span class="eyebrow">Privacy Philosophy</span>
+          <h2>Always Private — Save Nothing</h2>
+          <p>
+            TX NOVA never records your browsing history, never saves search logs, blocks third-party
+            cookies inside WebView, and includes zero tracking analytics.
+          </p>
+        </div>
+        <div class="privacy-col honesty-box">
+          <h3>Honest Privacy Limitations</h3>
+          <ul>
+            <li><strong>No false anonymity claims:</strong> TX NOVA is a browser, not a VPN or Tor network.</li>
+            <li>Your ISP, Wi-Fi router, DNS resolver, and visited websites can still see your IP address and connection metadata.</li>
+            <li>Optional live search suggestions send typed query characters to the suggestion provider unless turned off in Settings.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section container">
+      <div class="section-heading">
+        <span class="eyebrow">Android Installation</span>
+        <h2>Install TX NOVA in 30 seconds</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Download the APK</h3>
+          <p>Tap <strong>Download TX NOVA APK</strong> above on your Android phone (or transfer the file from your computer).</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Allow App Installation</h3>
+          <p>Open the downloaded <code>tx-nova-browser.apk</code> file and allow your browser/file manager to install apps if prompted.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Launch &amp; Browse</h3>
+          <p>Open TX NOVA and browse privately right away—no sign-up, no account, and no history saved.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>TX NOVA</strong> — A Browser by Metrix Studio
+        <p class="footer-sub">Designed for speed, simplicity, and privacy. Developed by Metrix Studio.</p>
+      </div>
+      <div class="footer-links">
+        <a id="footerReleaseLink" href="https://github.com/abd361/TX-nova-browser-3.0/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a id="footerSourceLink" href="https://github.com/abd361/TX-nova-browser-3.0" target="_blank" rel="noopener noreferrer">GitHub Source</a>
+        <a id="footerActionsLink" href="https://github.com/abd361/TX-nova-browser-3.0/actions" target="_blank" rel="noopener noreferrer">CI Builds</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

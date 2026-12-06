@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -51,3 +54,16 @@ jobs:
           name: tx-nova-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      - name: Publish APK to GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk tx-nova-browser.apk
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 tx-nova-browser.apk --clobber
+          else
+            gh release create v1.0.0 tx-nova-browser.apk \
+              --title "TX NOVA v1.0.0" \
+              --notes "TX NOVA — A Browser by Metrix Studio. Always Private — Save Nothing."
+          fi
